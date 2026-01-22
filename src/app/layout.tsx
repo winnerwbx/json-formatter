@@ -4,8 +4,8 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: 'JSON 格式化工具 | 扣子编程',
-    template: '%s | 扣子编程',
+    default: 'JSON 格式化工具 ｜ JSON Formatter',
+    template: '%s ｜ JSON Formatter',
   },
   description:
     '强大的 JSON 处理工具，支持格式化、压缩、转义、Python 互转、查找替换等功能',
